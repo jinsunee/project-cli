@@ -1,0 +1,36 @@
+{
+  "name": "create-my-app",
+  "version": "1.0.0",
+  "description": "CLI tool to scaffold Next.js or Vite projects with TypeScript and shadcn/ui",
+  "main": "dist/index.js",
+  "bin": {
+    "project": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "cli",
+    "nextjs",
+    "vite",
+    "typescript",
+    "shadcn",
+    "scaffold"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "inquirer": "^9.2.12",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "execa": "^5.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@types/inquirer": "^9.0.7",
+    "typescript": "^5.3.3"
+  }
+}
